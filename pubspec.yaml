@@ -1,0 +1,56 @@
+name: app1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  google_fonts: ^8.2.1
+  cached_network_image: ^3.4.1
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.5.5
+  intl: ^0.20.2
+  flutter_gen: ^5.15.0
+  url_launcher: ^6.3.2
+  flutter_animate: ^4.5.2
+  flutter_staggered_animations: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.2
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/mohammed.jpg
+    - assets/images/payment/
+    - assets/images/support/
+    - assets/images/sliders/
+    - assets/images/product/
+    - assets/images/categories/
+    - assets/images/men/
+    - assets/images/women/
+    - assets/images/menw/
+    - assets/images/womenp/
+    - assets/images/menh/
+    - assets/images/womenh/
+    - assets/images/womenpm/
+    - assets/images/sport/
