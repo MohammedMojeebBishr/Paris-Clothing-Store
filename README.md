@@ -1,71 +1,73 @@
-# متجر باريس - Paris Store
+# Paris Store - Paris Store
 
-هذا المشروع هو واجهة متجر إلكتروني عربي RTL مبنية باستخدام Flutter و Dart، مع تجربة عرض منتجات، تفاصيل المنتج، بحث محلي، السلة، المفضلة، الإشعارات، و صفحات معلوماتية مثل سياسة الخصوصية، الشروط والأحكام، حول التطبيق، و صفحة التواصل والدعم.
+This project is an Arabic RTL e-commerce store interface built using **Flutter and Dart**, featuring product browsing, product details, local search, shopping cart, favorites, notifications, and informational pages such as the Privacy Policy, Terms & Conditions, About the App, and Contact & Support.
 
-## وصف المشروع
+## Project Description
 
-تطبيق واجهة أمامية للمتجر تعتمد على بيانات ثابتة mock data داخل التطبيق، ولا تتصل بواجهة برمجية خارجية أو قاعدة بيانات حقيقية. الهدف هو عرض تجربة شراء كاملة ومرئية، مع دعم الوضع الفاتح والمظلم، اللغة العربية، والتخطيط من اليمين إلى اليسار.
+A front-end store application that uses static **mock data** within the app and does not connect to an external API or real database. The goal is to provide a complete and visually engaging shopping experience with support for **light and dark modes**, the **Arabic language**, and **right-to-left (RTL) layout**.
 
-## الصفحات والواجهات الرئيسية
+## Main Pages & Interfaces
 
-- الصفحة الرئيسية Home
-- صفحة تفاصيل المنتج Product Details
-- شاشة البحث Search
-- صفحة السلة Cart
-- صفحة المفضلة Favorites
-- شاشة الإعدادات Settings
-- صفحات السياسة والخصوصية Privacy Policy، الشروط والأحكام Terms، ونبذة عن التطبيق About
-- صفحة التواصل Support / Contact Us
+* Home
+* Product Details
+* Search
+* Cart
+* Favorites
+* Settings
+* Privacy Policy, Terms & Conditions, and About
+* Support / Contact Us
 
-## تهيئة التطبيق
+## App Setup
 
-1. تثبيت الاعتماديات:
+### 1. Install dependencies:
 
 ```bash
 flutter pub get
 ```
 
-2. تشغيل الاختبارات:
+### 2. Run tests:
 
 ```bash
 flutter test
 ```
 
-3. تشغيل التطبيق محلياً:
+### 3. Run the application locally:
 
 ```bash
 flutter run
 ```
 
-4. تشغيل في وب أو أجهزة محددة:
+### 4. Run on Web or specific devices:
 
 ```bash
 flutter run -d chrome
 flutter run -d android
 flutter run -d ios
+```
 
-## ملاحظات فنية
+## Technical Notes
 
-- يتم التحكم في الحالة العامة من خلال AppState و Provider.
-- بيانات المنتجات مكدسة داخل mock_data.dart.
-- البحث في الواجهة يعمل محلياً على بيانات ثابتة، وباللغة العربية مع تسوية نصية مبسطة.
-- تفاصيل المنتج تتوافق مع أسماء الألوان العربية التي تأتي من بيانات النموذج.
+* Global application state is managed using **AppState** and **Provider**.
+* Product data is stored in `mock_data.dart`.
+* Search works locally using static data, with Arabic language support and simplified text normalization.
+* Product details are compatible with the Arabic color names provided by the model data.
 
-## الأعمال المنجزة في هذه المرحلة
+## Work Completed in This Stage
 
-- تحسين صفحة التواصل والدعم بصرياً مع أزرار اتصال ثابتة في الواجهة الهادئة/المظلمة.
-- تحسين تجربة البحث والنتائج الفارغة والمرنة.
-- تحسين صفحة تفاصيل المنتج لتسوية ألوان المنتجات العربية إلى ألوان مرئية مناسبة.
-- تحسين الصفحة الرئيسية، شعار التطبيق، والسلايدر.
-- تحسين واجهات الشروط، السياسات، والتعريف بالتطبيق.
-- إعداد وثائق داخلية بالعربية للواجهة والتنفيذ الحالي.
+* Visually improved the Support / Contact page with fixed contact buttons for both light and dark interfaces.
+* Improved the search experience, including flexible empty-state results.
+* Improved the Product Details page by mapping Arabic product colors to appropriate visible colors.
+* Improved the Home page, application logo, and slider.
+* Improved the Terms, Privacy Policy, and About pages.
+* Added internal documentation in Arabic for the current interface and implementation.
 
+## 👨‍💻 Development & Design
 
-## 👨‍💻 البرمجة والتصميم
-**محمد مجيب بشر**
+**Mohammed Mojeeb Bishr**
 
 ---
 
-## 📞 التواصل
-- 967+ 772062777
-- 967+ 782807337
+## 📞 Contact
+
+* +967 772062777
+* +967 782807337
